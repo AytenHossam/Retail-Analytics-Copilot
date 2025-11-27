@@ -1,0 +1,11 @@
+dspy-ai>=2.4.9
+langgraph>=0.2.14
+langchain-core>=0.2.5
+langchain-community>=0.2.4
+scikit-learn>=1.4.2
+numpy>=1.26.0
+pandas>=2.2.0
+ollama>=0.2.1
+tqdm>=4.66.1
+rich>=13.7.0
+orjson>=3.10.0

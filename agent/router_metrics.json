@@ -1,0 +1,9 @@
+{
+  "model": "RouterProgram",
+  "train_size": 18,
+  "dev_size": 6,
+  "before_accuracy": 0.167,
+  "after_accuracy": 0.167,
+  "delta": 0.0,
+  "lm": "phi3.5:3.8b-mini-instruct-q4_K_M"
+}
